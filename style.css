@@ -1,0 +1,113 @@
+:root{
+	--Orange-500: hsl(25, 97%, 53%);
+    --White: hsl(0, 100%, 100%);
+    --Grey-500: hsl(217, 12%, 63%);
+    --Grey-900: #222933;
+    --Grey-950: hsl(216, 12%, 8%);
+    --grey:#242d36;
+}
+*{
+	box-sizing: border-box;
+}
+body{
+	font-family: overpass;
+	margin: 0;
+	padding: 0;
+}
+main{
+	background: var(--Grey-950);
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	color: white;
+}
+.rate-card{
+	background: #171e25;
+	padding: 3rem;
+	max-width: 400px;
+	border-radius: 25px;
+}
+img{
+	background: var(--grey);
+	padding: 13px;
+	border-radius: 50%;
+}
+.rate-card h2{
+	font-size: 1.8rem;
+}
+ p{
+	color: #646a74;
+	line-height: 1.4;
+	font-size: 15px;
+	font-weight: 500;
+}
+.ratings{
+	display: flex;
+	gap: 1rem;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+.ratings a{
+	padding: 14px;
+	text-decoration: none;
+	color: #646a74;
+	border-radius: 50%;
+	background: var(--grey);
+	width: 40px;
+	height: 40px;
+}
+a:active{
+  background: white;
+  color: black;
+}
+.ratings a.active {
+    background-color: hsl(25, 97%, 53%); /* Orange */
+    color: white;
+}
+button{
+	border: none;
+	background: var(--Orange-500);
+	color: white;
+	padding: 10px 20px;
+	border-radius: 20px;
+	margin-top: 25px;
+	width: 100%;
+	font-weight: 400;
+}
+button:active{
+	background-color: white;
+	color: black;
+}
+.Thank{
+	background: #171e25;
+	padding: 3rem;
+	max-width: 400px;
+	border-radius: 25px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	margin: 0 auto;
+	text-align: center;
+}
+.Thank svg{
+	margin: 10px auto;
+}
+#selected{
+ background: var(--grey);
+ font-size: 15px;
+ color: var(--Orange-500);
+ padding: 6px;
+ border-radius: 20px;
+}
+.hide{
+	display: none;
+}
+@media (max-width: 480px){
+	.Thank, .rate-card{
+		padding: 1.8rem;
+		width: 340px;
+	}
+}
